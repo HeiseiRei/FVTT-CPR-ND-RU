@@ -1,4 +1,6 @@
-# Cyberpunk RED Core - Russian Translation
+# CPR ND RU
+
+[Development and translation credits](CREDITS.md)
 
 This module contains the community-maintained Russian translation for
 Cyberpunk RED Core. The system itself remains the source of English strings;

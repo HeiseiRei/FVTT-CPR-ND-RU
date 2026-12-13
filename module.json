@@ -1,6 +1,6 @@
 {
   "id": "cpr-ru",
-  "title": "Cyberpunk RED Core - Russian Translation",
+  "title": "CPR ND RU",
   "description": "Community-maintained Russian localization for Cyberpunk RED Core.",
   "version": "0.1.0",
   "compatibility": {
@@ -9,6 +9,9 @@
     "maximum": "14"
   },
   "authors": [
+    {
+      "name": "Heiseirei"
+    },
     {
       "name": "Cyberpunk RED Core Translation Contributors"
     }
